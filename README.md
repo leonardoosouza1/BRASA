@@ -32,6 +32,7 @@ The 177 M V2, closed on clean Brazilian text with lessons. All exams use questio
 | V2 | 177 M | window of 4,096 bytes, a liquid layer beside the attention; design chosen with three seeds | 1.227 at a third of its run |
 | V2 closed | 177 M | 55,000 steps on clean pt-BR text with document ends marked, 5 % lessons, learning rate falling to zero | table above |
 | Lessons on top | 177 M | short lesson runs: concentrated lessons, best-of-8 answers, a teacher model (Qwen) | taught facts up to 78 %; no gain in conversation over the closed V2 |
+| **V2 long, closed with conversation** | 177 M | the long run read on to step 202,000 (held-out error 0.978), then a closing run with 10 % lessons and conversation | strict judge **30.7 %** (closed V2: 27.1 % in the same call), taught facts 75.5 %, "Não sei" 99.6 %: the best BRASA so far |
 | **Byte bank** | 177 M + 10 GB bank | see below | never-taught facts 26.5 → 31.3 % |
 
 The long V2 run (254,000 steps planned) continues on the side: about 170,000 steps done.
