@@ -78,4 +78,4 @@ Model: closed V2 (177 M). "Never taught" means facts the lessons never contained
 3. A gate that sends conversation questions to "no bank".
 4. Train the model together with the navigation, so it learns when to trust the bank.
 
-The code is in the IARA repository, branch `exp/byte-memory`: `crates/iara-brasa/src/byte_memory.rs`, `nav_voice.rs`, `kernels/byte_memory.hip`.
+The code is in the IARA repository, branch `main`: `crates/iara-brasa/src/byte_memory.rs`, `nav_voice.rs`, `kernels/byte_memory.hip`. Later navigation versions and the research that followed are summarised in the [README](../README.md).

@@ -59,12 +59,15 @@ We ran these on the first version only (lessons only).
 - By a word count on a sample, about 10 % of the text was European Portuguese.
 - We followed the error per byte and did not ask the model questions. The error fell while it could answer almost nothing.
 
-## Next
+## What came after (2026-12-17 to 22)
 
-- Running: lessons with real Wikipedia paragraphs and with wrong passages on purpose.
-- Queued: everyday conversation, with 400 separate test questions.
-- Ready: 10 GB of unread text for the next model, filtered for Brazilian Portuguese, with every document end marked.
-- Later: a better search, so the model can look facts up instead of guessing.
+- The planned items were done. The V2 was closed on clean Brazilian text with every document end marked and 5 %
+  lessons, and later, after reading longer, closed again with 10 % lessons and everyday conversation. The best model
+  answers 75.5 % of taught facts in new words, 94.8 % of passage questions, says "Não sei" 99.6 % of the time when the
+  passage lacks the answer, and gets 30.7 % of 400 separate conversation questions on topic and correct under a strict
+  judge. Never-taught facts stay low (27.5 %).
+- Looking facts up instead of guessing became the byte bank: see [BYTE-BANK.md](BYTE-BANK.md) and the
+  [README](../README.md).
 
 ## Run the exam
 
